@@ -1,0 +1,13 @@
+arxiv
+requests
+urllib3
+PyMuPDF
+pdfplumber
+PyPDF2
+json-repair
+markdown
+
+# Optional: OCR fallback for scanned/image PDFs. Also needs the `tesseract`
+# system binary installed separately.
+pytesseract
+Pillow

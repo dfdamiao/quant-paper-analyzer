@@ -1,0 +1,407 @@
+{
+  "1492282": {
+    "id": "1492282",
+    "category": "Banking & Insurance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1492282",
+    "papers_downloaded": 1460,
+    "papers_skipped": 6,
+    "papers_unavailable": 301,
+    "last_page_processed": 36
+  },
+  "1175282": {
+    "id": "1175282",
+    "category": "Behavioral & Experimental Finance (Editor's Choice) eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1175282",
+    "papers_downloaded": 350,
+    "papers_skipped": 9,
+    "papers_unavailable": 119,
+    "last_page_processed": 40
+  },
+  "1504395": {
+    "id": "1504395",
+    "category": "Behavioral & Experimental Finance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1504395",
+    "papers_downloaded": 111,
+    "papers_skipped": 0,
+    "papers_unavailable": 5,
+    "last_page_processed": 0
+  },
+  "1508951": {
+    "id": "1508951",
+    "category": "Capital Markets: Asset Pricing & Valuation eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1508951",
+    "papers_downloaded": 270,
+    "papers_skipped": 10,
+    "papers_unavailable": 49,
+    "last_page_processed": 0
+  },
+  "1504403": {
+    "id": "1504403",
+    "category": "Capital Markets: Market Efficiency eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1504403",
+    "papers_downloaded": 373,
+    "papers_skipped": 7,
+    "papers_unavailable": 159,
+    "last_page_processed": 0
+  },
+  "1504404": {
+    "id": "1504404",
+    "category": "Capital Markets: Market Microstructure eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1504404",
+    "papers_downloaded": 819,
+    "papers_skipped": 6,
+    "papers_unavailable": 353,
+    "last_page_processed": 0
+  },
+  "4910885": {
+    "id": "4910885",
+    "category": "Climate Finance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=4910885",
+    "papers_downloaded": 13,
+    "papers_skipped": 0,
+    "papers_unavailable": 13,
+    "last_page_processed": 60
+  },
+  "2724783": {
+    "id": "2724783",
+    "category": "Consumer Financial Fraud eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=2724783",
+    "papers_downloaded": 256,
+    "papers_skipped": 1,
+    "papers_unavailable": 127,
+    "last_page_processed": 8
+  },
+  "1508969": {
+    "id": "1508969",
+    "category": "Corporate Finance: Capital Structure & Payout Policies eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1508969",
+    "papers_downloaded": 369,
+    "papers_skipped": 3,
+    "papers_unavailable": 588,
+    "last_page_processed": 80
+  },
+  "1508972": {
+    "id": "1508972",
+    "category": "Corporate Finance: Governance, Corporate Control & Organization eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1508972",
+    "papers_downloaded": 239,
+    "papers_skipped": 1,
+    "papers_unavailable": 159,
+    "last_page_processed": 88
+  },
+  "1508981": {
+    "id": "1508981",
+    "category": "Corporate Finance: Valuation, Capital Budgeting & Investment Policy eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1508981",
+    "papers_downloaded": 43,
+    "papers_skipped": 0,
+    "papers_unavailable": 29,
+    "last_page_processed": 90
+  },
+  "3839004": {
+    "id": "3839004",
+    "category": "Cryptocurrency Research eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=3839004",
+    "papers_downloaded": 565,
+    "papers_skipped": 7,
+    "papers_unavailable": 258,
+    "last_page_processed": 25
+  },
+  "1504400": {
+    "id": "1504400",
+    "category": "Derivatives eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1504400",
+    "papers_downloaded": 601,
+    "papers_skipped": 4,
+    "papers_unavailable": 357,
+    "last_page_processed": 0
+  },
+  "1492283": {
+    "id": "1492283",
+    "category": "Emerging Markets: Finance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1492283",
+    "papers_downloaded": 17,
+    "papers_skipped": 0,
+    "papers_unavailable": 5,
+    "last_page_processed": 0
+  },
+  "1504411": {
+    "id": "1504411",
+    "category": "European Finance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1504411",
+    "papers_downloaded": 92,
+    "papers_skipped": 0,
+    "papers_unavailable": 64,
+    "last_page_processed": 45
+  },
+  "282": {
+    "id": "282",
+    "category": "Finance Education eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=282",
+    "papers_downloaded": 450,
+    "papers_skipped": 2,
+    "papers_unavailable": 537,
+    "last_page_processed": 0
+  },
+  "2012943": {
+    "id": "2012943",
+    "category": "Financial Crises eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=2012943",
+    "papers_downloaded": 740,
+    "papers_skipped": 23,
+    "papers_unavailable": 159,
+    "last_page_processed": 0
+  },
+  "2357013": {
+    "id": "2357013",
+    "category": "Financial Literacy eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=2357013",
+    "papers_downloaded": 56,
+    "papers_skipped": 29,
+    "papers_unavailable": 28,
+    "last_page_processed": 0
+  },
+  "2012946": {
+    "id": "2012946",
+    "category": "Governance, Incentives & Compensation eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=2012946",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "1205671": {
+    "id": "1205671",
+    "category": "History of Finance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1205671",
+    "papers_downloaded": 202,
+    "papers_skipped": 24,
+    "papers_unavailable": 207,
+    "last_page_processed": 0
+  },
+  "1552954": {
+    "id": "1552954",
+    "category": "Household Finance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1552954",
+    "papers_downloaded": 418,
+    "papers_skipped": 0,
+    "papers_unavailable": 101,
+    "last_page_processed": 78
+  },
+  "964074": {
+    "id": "964074",
+    "category": "International Corporate Finance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=964074",
+    "papers_downloaded": 248,
+    "papers_skipped": 1,
+    "papers_unavailable": 78,
+    "last_page_processed": 85
+  },
+  "1504392": {
+    "id": "1504392",
+    "category": "Mutual Funds, Hedge Funds & Investment Industry eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1504392",
+    "papers_downloaded": 210,
+    "papers_skipped": 1,
+    "papers_unavailable": 71,
+    "last_page_processed": 0
+  },
+  "3074864": {
+    "id": "3074864",
+    "category": "Other Financial Economics eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=3074864",
+    "papers_downloaded": 1189,
+    "papers_skipped": 25,
+    "papers_unavailable": 309,
+    "last_page_processed": 0
+  },
+  "974963": {
+    "id": "974963",
+    "category": "Pension Risk Management eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=974963",
+    "papers_downloaded": 161,
+    "papers_skipped": 12,
+    "papers_unavailable": 66,
+    "last_page_processed": 16
+  },
+  "2012928": {
+    "id": "2012928",
+    "category": "Property, Casualty & Life Insurance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=2012928",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "1492470": {
+    "id": "1492470",
+    "category": "Real Estate eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1492470",
+    "papers_downloaded": 82,
+    "papers_skipped": 0,
+    "papers_unavailable": 34,
+    "last_page_processed": 119
+  },
+  "2012950": {
+    "id": "2012950",
+    "category": "Regulation of Financial Institutions eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=2012950",
+    "papers_downloaded": 192,
+    "papers_skipped": 8,
+    "papers_unavailable": 27,
+    "last_page_processed": 21
+  },
+  "2012952": {
+    "id": "2012952",
+    "category": "Risk Management & Analysis in Financial Institutions eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=2012952",
+    "papers_downloaded": 420,
+    "papers_skipped": 1,
+    "papers_unavailable": 61,
+    "last_page_processed": 0
+  },
+  "1492472": {
+    "id": "1492472",
+    "category": "Risk Management eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1492472",
+    "papers_downloaded": 184,
+    "papers_skipped": 2,
+    "papers_unavailable": 65,
+    "last_page_processed": 0
+  },
+  "3531248": {
+    "id": "3531248",
+    "category": "Wealth Management (Editor's Choice) eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=3531248",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "3396746": {
+    "id": "3396746",
+    "category": "Wealth Management eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=3396746",
+    "papers_downloaded": 160,
+    "papers_skipped": 0,
+    "papers_unavailable": 24,
+    "last_page_processed": 35
+  },
+  "4058866": {
+    "id": "4058866",
+    "category": "Global Currencies eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=4058866",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "4058865": {
+    "id": "4058865",
+    "category": "Global Equities, Exchanges & Investment Indices eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=4058865",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "4058861": {
+    "id": "4058861",
+    "category": "Quantitative Methods in Investing & Financial Statement Analysis eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=4058861",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "3473453": {
+    "id": "3473453",
+    "category": "Investing eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=3473453",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "4058857": {
+    "id": "4058857",
+    "category": "Global Investment Strategy eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=4058857",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "1368328": {
+    "id": "1368328",
+    "category": "Game Theory & Bargaining Theory eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1368328",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "2531778": {
+    "id": "2531778",
+    "category": "Global Commodity Issues eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=2531778",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "898514": {
+    "id": "898514",
+    "category": "History of Economics eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=898514",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "1508744": {
+    "id": "1508744",
+    "category": "International Finance eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1508744",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "1492207": {
+    "id": "1492207",
+    "category": "Economic History eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1492207",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "1504263": {
+    "id": "1504263",
+    "category": "Behavioral & Experimental Economics eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1504263",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "4214854": {
+    "id": "4214854",
+    "category": "Financial Mathematics eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=4214854",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  },
+  "1091964": {
+    "id": "1091964",
+    "category": "Financial Engineering eJournal",
+    "url": "https://papers.ssrn.com/sol3/JELJOUR_Results.cfm?form_name=journalBrowse&journal_id=1091964",
+    "papers_downloaded": 0,
+    "papers_skipped": 0,
+    "papers_unavailable": 0,
+    "last_page_processed": 0
+  }
+}

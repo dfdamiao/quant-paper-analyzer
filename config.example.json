@@ -1,0 +1,8 @@
+{
+  "llm_api_keys": {
+    "google": [],
+    "mistral": ["YOUR_MISTRAL_API_KEY"],
+    "groq": [],
+    "perplexity": []
+  }
+}

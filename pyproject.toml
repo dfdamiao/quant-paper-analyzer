@@ -1,0 +1,35 @@
+[project]
+name = "quant-paper-analyzer"
+version = "0.1.0"
+description = "Fetch quantitative-finance research papers from arXiv and analyze/score them with an LLM (Mistral, Google, Groq, or Perplexity), with prompt-injection-safe handling of untrusted PDF text."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Daniel Damiao" }]
+dependencies = [
+    "arxiv",
+    "requests",
+    "urllib3",
+    "PyMuPDF",
+    "pdfplumber",
+    "PyPDF2",
+    "json-repair",
+    "markdown",
+]
+
+[project.optional-dependencies]
+ocr = ["pytesseract", "Pillow"]
+dev = ["ruff"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["paperscope*"]
+
+[tool.setuptools.package-data]
+paperscope = ["*.json"]
+
+[tool.ruff]
+line-length = 88

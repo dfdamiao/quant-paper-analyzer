@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.ruff_cache/
+.pytest_cache/
+
+# Local config (your API keys) + downloaded papers + analyses + outputs
+config.json
+/arxiv_papers/
+/ssrn_papers/
+/paper_analyses/
+/outputs/
+/logs/
+*.pdf
+*.html
+paper_scores*.json
+
+# env
+.env
+.venv/
+venv/
+.DS_Store
