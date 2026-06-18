@@ -90,7 +90,9 @@ class LLMClient:
 
     def __init__(
         self,
-        provider: Literal["google", "mistral", "perplexity", "groq"] = "google",
+        provider: Literal[
+            "google", "gemini", "anthropic", "mistral", "perplexity", "groq"
+        ] = "google",
         api_keys: Optional[List[str]] = None,
         models: Optional[List[str]] = None,
     ):
@@ -220,6 +222,22 @@ class LLMClient:
                 "llama-3.1-8b-instant",  # 6K TPM, 8K output
                 "llama-3.1-70b-versatile",  # High TPM, 8K output
             ],
+            # Gemini (Google AI Studio) — same endpoint/key as "google", but
+            # the full Gemini models (1M context, higher quality than Gemma).
+            # Free-tier RPM is lower than Gemma; rotation handles 429s.
+            "gemini": [
+                "gemini-2.5-flash",  # balanced quality/speed, 1M context
+                "gemini-2.5-flash-lite",  # cheaper/faster fallback
+                "gemini-2.5-pro",  # highest quality, most rate-limited
+            ],
+            # Anthropic Claude (Messages API). Model IDs current as of this
+            # build; override with --model and check the latest at
+            # https://docs.anthropic.com/en/docs/about-claude/models
+            "anthropic": [
+                "claude-sonnet-4-6",  # balanced default for batch analysis
+                "claude-haiku-4-5-20251001",  # fast/cheap fallback
+                "claude-opus-4-8",  # highest quality
+            ],
         }
         return defaults[self.provider]
 
@@ -255,6 +273,10 @@ class LLMClient:
             return 1000000  # 1M context
         elif "gemma" in model:
             return 8192  # 8K context
+
+        # Anthropic Claude models — 200K context
+        elif "claude" in model:
+            return 200000
 
         # Groq models (Llama)
         elif "llama" in model:
@@ -558,8 +580,11 @@ Respond with ONLY valid JSON, no additional text."""
 
     def _call_llm(self, prompt: str) -> str:
         """Call LLM provider API"""
-        if self.provider == "google":
+        if self.provider in ("google", "gemini"):
+            # Same Google AI endpoint/key; only the default models differ.
             return self._call_google(prompt)
+        elif self.provider == "anthropic":
+            return self._call_anthropic(prompt)
         elif self.provider == "mistral":
             return self._call_mistral(prompt)
         elif self.provider == "perplexity":
@@ -638,6 +663,98 @@ Respond with ONLY valid JSON, no additional text."""
 
                 # Other errors
                 self.logger.error(f"Google API error: {response.status_code}")
+                self.logger.error(f"Response: {response.text}")
+                response.raise_for_status()
+
+            except requests.exceptions.Timeout:
+                self.logger.warning(f"⏱️  Timeout for {self.current_model}, retrying...")
+                rotation_attempt += 1
+                continue
+
+        raise RuntimeError(f"Failed after {max_rotation_attempts} rotation attempts")
+
+    def _call_anthropic(self, prompt: str) -> str:
+        """Call Anthropic Claude (Messages API) with key + model rotation.
+
+        Endpoint: https://api.anthropic.com/v1/messages
+        Get a key from: https://console.anthropic.com/settings/keys
+        The prompt already carries the [PAPER_START]/[PAPER_END] injection guard
+        from _create_analysis_prompt, so it is sent as a single user message.
+        """
+        if not self.current_api_key:
+            raise ValueError(
+                "Anthropic API key required. Get from: "
+                "https://console.anthropic.com/settings/keys"
+            )
+
+        max_rotation_attempts = len(self.api_keys) * len(self.models)
+        rotation_attempt = 0
+
+        while rotation_attempt < max_rotation_attempts:
+            url = "https://api.anthropic.com/v1/messages"
+            headers = {
+                "x-api-key": self.current_api_key,
+                "anthropic-version": "2023-06-01",
+                "content-type": "application/json",
+            }
+            payload = {
+                "model": self.current_model,
+                "max_tokens": 8192,
+                "temperature": 0.1,
+                "messages": [{"role": "user", "content": prompt}],
+            }
+
+            try:
+                response = self.session.post(
+                    url, headers=headers, json=payload, timeout=90
+                )
+
+                if response.status_code == 200:
+                    blocks = response.json().get("content", [])
+                    text = "".join(
+                        b.get("text", "")
+                        for b in blocks
+                        if isinstance(b, dict) and b.get("type") == "text"
+                    )
+                    if not text:
+                        raise ValueError(
+                            f"Empty/parse-failed Anthropic response: {response.json()}"
+                        )
+                    self.logger.info(
+                        f"✅ Anthropic API success with {self.current_model}"
+                    )
+                    return text
+
+                # 429 = rate limit, 529 = overloaded — rotate model then key.
+                if response.status_code in (429, 529):
+                    self.logger.warning(
+                        f"⚠️  {response.status_code} for model={self.current_model}, "
+                        f"key #{self.current_key_index + 1}"
+                    )
+                    delay = random.uniform(2, 4)
+                    self.logger.info(f"⏱️  Waiting {delay:.1f}s before rotation...")
+                    time.sleep(delay)
+
+                    if self._rotate_model():
+                        rotation_attempt += 1
+                        continue
+                    if self._rotate_key():
+                        self.current_model_index = 0
+                        self.logger.info(f"🔄 Reset to model: {self.current_model}")
+                        rotation_attempt += 1
+                        continue
+
+                    self.logger.warning(
+                        "⏸️  All key + model combos limited. Waiting 90s for reset..."
+                    )
+                    time.sleep(90)
+                    self.current_key_index = 0
+                    self.current_model_index = 0
+                    rotation_attempt += 1
+                    continue
+
+                # Other errors — surface them.
+                self.logger.error(f"Anthropic API error: {response.status_code}")
                 self.logger.error(f"Response: {response.text}")
                 response.raise_for_status()
 
@@ -1706,7 +1823,9 @@ def main():
     )
     parser.add_argument(
         "--provider",
-        choices=["google", "mistral", "perplexity", "groq"],
+        choices=[
+            "google", "gemini", "anthropic", "mistral", "perplexity", "groq"
+        ],
         default="google",
     )
     parser.add_argument("--api-key", help="API key for LLM provider")
@@ -1717,9 +1836,13 @@ def main():
 
     # Load API keys: --api-key wins, else env / config.json (see settings.py).
     api_keys = [args.api_key] if args.api_key else []
-    if not api_keys and args.provider in ["google", "mistral", "perplexity", "groq"]:
+    if not api_keys:
         from paperscope.settings import get_api_keys
         api_keys = get_api_keys(args.provider)
+        # Gemini uses the same Google AI Studio key as the "google" provider;
+        # fall back to it if no gemini-specific key was configured.
+        if not api_keys and args.provider == "gemini":
+            api_keys = get_api_keys("google")
         if api_keys:
             print(f"Loaded {len(api_keys)} {args.provider} API key(s).")
 

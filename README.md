@@ -1,8 +1,8 @@
 # quant-paper-analyzer
 
 Fetch quantitative-finance research papers from **arXiv** and analyze + score them
-with an **LLM** (Mistral, Google, Groq, or Perplexity). The analyzer extracts a
-paper's text, asks an LLM for a structured JSON breakdown (contribution,
+with an **LLM** (Claude, Gemini, Mistral, Groq, or Perplexity). The analyzer
+extracts a paper's text, asks an LLM for a structured JSON breakdown (contribution,
 methodology, findings, trading applicability, implementation pitfalls, ...), and
 a scorer ranks papers by trading relevance.
 
@@ -34,14 +34,29 @@ Python >= 3.11.
 ## Bring your own LLM key
 
 No keys ship with this repo. Provide your own via environment variables
-(comma-separated; multiple keys rotate):
+(comma-separated; multiple keys rotate to spread rate limits):
 
 ```bash
-export PAPERSCOPE_MISTRAL_API_KEYS="key1,key2"
+export PAPERSCOPE_ANTHROPIC_API_KEYS="sk-ant-..."   # Claude
+export PAPERSCOPE_GEMINI_API_KEYS="..."             # Gemini
 ```
 
 or copy `config.example.json` to `config.json` and fill in `llm_api_keys`. See
 `paperscope/settings.py`.
+
+| `--provider` | Models (default, rotated) | Get a key |
+|---|---|---|
+| `anthropic` | Claude Sonnet / Haiku / Opus | https://console.anthropic.com/settings/keys |
+| `gemini` | Gemini 2.5 Flash / Flash-Lite / Pro | https://aistudio.google.com/apikey |
+| `google` | Gemma 3 (free, high RPM) | https://aistudio.google.com/apikey |
+| `mistral` | Mistral Large / Medium | https://console.mistral.ai/ |
+| `groq` | Llama 3.x / 4 | https://console.groq.com/keys |
+| `perplexity` | Sonar Pro | https://www.perplexity.ai/settings/api |
+
+`gemini` and `google` share the same Google AI Studio key: a `gemini` run falls
+back to the `google` key if no gemini-specific key is set. Override the model on
+any provider with `--model` (e.g. `--model claude-opus-4-8`); current Claude IDs
+are listed at https://docs.anthropic.com/en/docs/about-claude/models.
 
 ## Quick start
 
@@ -51,7 +66,11 @@ python -m examples.fetch_arxiv
 
 # Analyze PDFs in a folder with an LLM (needs a key for the chosen provider):
 python -m paperscope.academic_paper_analyzer \
-  --papers-dir ./arxiv_papers --output-dir ./paper_analyses --provider mistral
+  --papers-dir ./arxiv_papers --output-dir ./paper_analyses --provider anthropic
+
+# Or use Gemini / Mistral / etc.:
+python -m paperscope.academic_paper_analyzer \
+  --papers-dir ./arxiv_papers --output-dir ./paper_analyses --provider gemini
 
 # Score the analyses and build an HTML report:
 python -m paperscope.paper_scorer_v2 --analyses-dir ./paper_analyses --output paper_scores_v2.json

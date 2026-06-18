@@ -1,7 +1,9 @@
 {
   "llm_api_keys": {
+    "anthropic": ["YOUR_ANTHROPIC_API_KEY"],
+    "gemini": ["YOUR_GOOGLE_AI_STUDIO_KEY"],
     "google": [],
-    "mistral": ["YOUR_MISTRAL_API_KEY"],
+    "mistral": [],
     "groq": [],
     "perplexity": []
   }
