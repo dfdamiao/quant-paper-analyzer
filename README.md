@@ -1,5 +1,7 @@
 # quant-paper-analyzer
 
+> **Not maintained.** This repository is no longer maintained (December 2026). The code stays available as-is for reference; issues and pull requests are not monitored.
+
 Fetch quantitative-finance research papers from **arXiv** and analyze + score them
 with an **LLM** (Claude, Gemini, Mistral, Groq, or Perplexity). The analyzer
 extracts a paper's text, asks an LLM for a structured JSON breakdown (contribution,
